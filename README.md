@@ -711,3 +711,7 @@ Yes. Same-provider conversion is handled gracefully and may return a direct resu
 ## License
 
 MIT License (with OpenAI/Anthropic Rider). See [LICENSE](LICENSE).
+
+## claude-node
+
+[claude-node](https://github.com/claude-node/claude-node): claude-node: Python package for bridging Claude Code CLI via subprocess and stream-json
